@@ -1,0 +1,9 @@
+# Cloudflare Pages Redirects
+# https://developers.cloudflare.com/pages/platform/redirects/
+
+# SPA Routing - Redirect all routes to index.html (except for files)
+# This ensures React Router works correctly
+/*    /index.html   200
+
+# API proxy (optional) - Uncomment if you want to proxy backend API through Cloudflare
+# /api/*  https://your-backend-url.com/api/:splat  200

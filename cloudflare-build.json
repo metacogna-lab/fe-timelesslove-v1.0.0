@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developers.cloudflare.com/pages/platform/build-configuration/schema.json",
+  "version": 1,
+  "build": {
+    "command": "bun install && bun run build",
+    "cwd": "/",
+    "watchPaths": [
+      "src/**",
+      "public/**",
+      "index.html",
+      "package.json",
+      "vite.config.ts",
+      "tsconfig.json"
+    ]
+  },
+  "deploy": {
+    "outputDirectory": "dist",
+    "environment": {
+      "NODE_VERSION": "20",
+      "BUN_VERSION": "1.0.0"
+    }
+  }
+}
