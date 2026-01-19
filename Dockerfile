@@ -48,8 +48,8 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 LABEL maintainer="Timeless Love Team"
 LABEL description="Timeless Love Frontend - React/Vite SPA"
 
-# Expose port 80
-EXPOSE 80
+# Expose port 8080
+EXPOSE 8080
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
